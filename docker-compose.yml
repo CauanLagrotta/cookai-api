@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: cookai-container
+    environment:
+      POSTGRES_USER: cookai
+      POSTGRES_PASSWORD: cookai
+      POSTGRES_DB: cookai-db
+    ports:
+      - "5432:5432"
+    volumes:
+      - cookai_data:/var/lib/postgresql
+
+volumes:
+  cookai_data:
