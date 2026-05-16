@@ -1,0 +1,12 @@
+-- Seed para desenvolvimento
+
+INSERT INTO receipt (id, name, description, ingredients, instructions, preparation_time, difficulty, is_saved, portions, created_at, updated_at)
+VALUES
+  (gen_random_uuid(), 'Pão de Queijo', 'Pão de queijo mineiro tradicional', '1 kg polvilho azedo, 1 kg queijo minas meia cura ralado, 2 ovos, sal a gosto', 'Misture o polvilho com o sal, adicione os ovos, incorpore o queijo, modele e asse em forno médio.', 40, 0, true, '20 unidades', NOW(), NOW()),
+  (gen_random_uuid(), 'Macarrão ao Alho', 'Macarrão simples com alho refogado', '500g macarrão, 6 dentes de alho picados, azeite, sal, pimenta', 'Cozinhe o macarrão, refogue o alho no azeite, misture tudo.', 20, 0, false, '4 porções', NOW(), NOW()),
+  (gen_random_uuid(), 'Feijoada', 'Feijoada brasileira completa', '500g feijão preto, 200g bacon, 200g lingüiça, 200g carne seca, cebola, alho, louro', 'Cozinhe o feijão, refogue as carnes, misture tudo e deixe cozinhar por 2 horas.', 180, 2, true, '8 porções', NOW(), NOW()),
+  (gen_random_uuid(), 'Omelete', 'Omelete rápido de café da manhã', '3 ovos, sal, pimenta, queijo ralado, salsinha', 'Bata os ovos, aqueça a frigideira, despeje e cozinhe dos dois lados.', 10, 0, false, '1 porção', NOW(), NOW()),
+  (gen_random_uuid(), 'Risoto de Cogumelos', 'Risoto cremoso com cogumelos', '300g arroz arbório, 200g cogumelos, caldo de galinha, vinho branco, cebola, manteiga', 'Refogue a cebola, adicione o arroz, vá adicionando caldo aos poucos, finalize com queijo.', 45, 1, true, '4 porções', NOW(), NOW()),
+  (gen_random_uuid(), 'Frango Assado', 'Frango assado com ervas', '1 frango inteiro, alecrim, tomilho, alho, azeite, sal, limão', 'Tempere o frango, coloque as ervas, asse em forno médio por 1 hora.', 60, 1, false, '6 porções', NOW(), NOW()),
+  (gen_random_uuid(), 'Pudim de Leite', 'Pudim tradicional brasileiro', '1 lata de leite condensado, 1 lata de leite, 3 ovos, açúcar para caramelar', 'Bata tudo no liquidificador, despeje sobre o açúcar caramelizado e asse em banho-maria.', 60, 0, true, '8 porções', NOW(), NOW()),
+  (gen_random_uuid(), 'Carpaccio', 'Carpaccio italiano com rúcula', '300g filé mignon fino, alcaparras, parmesan, azeite, rúcula', 'Corte as folhas de carne, disponha num prato, tempere com azeite e finalize com rúcula.', 15, 2, false, '2 porções', NOW(), NOW());
