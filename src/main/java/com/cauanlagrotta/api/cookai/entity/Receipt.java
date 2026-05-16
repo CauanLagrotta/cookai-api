@@ -2,13 +2,23 @@ package com.cauanlagrotta.api.cookai.entity;
 
 
 import com.cauanlagrotta.api.cookai.entity.enums.Difficulty;
-import jakarta.persistence.Column;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import org.springframework.data.annotation.CreatedDate;
+import org.springframework.data.annotation.LastModifiedDate;
 
+import java.time.LocalDateTime;
 import java.util.UUID;
 
+@Entity
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@Table(name = "receipt")
 public class Receipt {
   @Id
   @GeneratedValue(strategy = GenerationType.UUID)
@@ -41,4 +51,12 @@ public class Receipt {
 
   @Column
   private Difficulty difficulty = Difficulty.EASY;
+
+  @Column(name = "created_at")
+  @CreatedDate
+  private LocalDateTime createdAt;
+
+  @Column(name = "updated_at")
+  @LastModifiedDate
+  private LocalDateTime updatedAt;
 }
